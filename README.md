@@ -4,7 +4,6 @@
 ![Platform](https://img.shields.io/badge/Plataforma-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Cifrado](https://img.shields.io/badge/Cifrado-AES--256--GCM-green)
 ![KDF](https://img.shields.io/badge/KDF-Argon2id-blueviolet)
-![Licencia](https://img.shields.io/badge/Licencia-MIT-yellow)
 
 Gestor de contraseñas **personal, de escritorio y 100% local**. Tus datos nunca
 salen de tu equipo y se guardan cifrados con criptografía estándar de la industria.
