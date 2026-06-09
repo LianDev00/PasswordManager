@@ -1,4 +1,4 @@
-# 🔐 Gestor de Contraseñas
+# Gestor de Contraseñas
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Plataforma-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
@@ -16,7 +16,7 @@ nunca se almacena, y sin ella la bóveda es indescifrable.
 
 ## Tabla de contenidos
 
-- [🔐 Gestor de Contraseñas](#-gestor-de-contraseñas)
+- [Gestor de Contraseñas](#gestor-de-contraseñas)
   - [Tabla de contenidos](#tabla-de-contenidos)
   - [Características](#características)
   - [Modelo de seguridad](#modelo-de-seguridad)
@@ -41,21 +41,21 @@ nunca se almacena, y sin ella la bóveda es indescifrable.
 
 ## Modelo de seguridad
 
-```
-  Contraseña maestra
+```text
+Contraseña maestra
          │
          ▼
    ┌───────────┐   salt (aleatorio, único por bóveda)
    │ Argon2id  │◄──────────────────────────────────────┐
-   └───────────┘                                        │
-         │ clave de 256 bits (solo en memoria)          │
-         ▼                                               │
-   ┌───────────┐   nonce (aleatorio por guardado)       │
-   │ AES-256   │◄──────────────────────────────────┐    │
-   │   GCM     │                                    │    │
-   └───────────┘                                    │    │
-         │                                          │    │
-         ▼                                          │    │
+   └───────────┘                                       │
+         │ clave de 256 bits (solo en memoria)         │
+         ▼                                             │
+   ┌───────────┐   nonce (aleatorio por guardado)      │
+   │ AES-256   │◄────────────────────────────┐         │
+   │   GCM     │                             │         │
+   └───────────┘                             │         │
+         │                                   │         │
+         ▼                                   │         │
    vault.dat  ──►  { version, kdf{salt,…}, nonce, ciphertext }
                                           ▲         ▲
                           (no son secretos; viajan en claro)
@@ -120,7 +120,7 @@ cualquier carpeta o crear un acceso directo en el escritorio.
 
 ## Estructura
 
-```
+```text
 PasswordManager/
 ├── core/
 │   ├── crypto.py       # derivación de clave (Argon2id) + cifrado (AES-GCM)
