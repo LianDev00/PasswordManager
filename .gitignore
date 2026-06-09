@@ -1,0 +1,71 @@
+# ─────────────────────────────────────────────────────────────
+#  SECRETOS — NUNCA exponer en el repositorio
+# ─────────────────────────────────────────────────────────────
+# Bóvedas de contraseñas (datos cifrados del usuario)
+*.dat
+*.vault
+.password_manager/
+vault.dat
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+config.local.*
+
+# Claves y certificados
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# ─────────────────────────────────────────────────────────────
+#  Artefactos generados (PyInstaller / build)
+# ─────────────────────────────────────────────────────────────
+build/
+dist/
+*.manifest
+
+# ─────────────────────────────────────────────────────────────
+#  Python — caché y entornos
+# ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.Python
+*.egg-info/
+.eggs/
+
+# ─────────────────────────────────────────────────────────────
+#  Temporales y logs
+# ─────────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.log
+*.swp
+
+# ─────────────────────────────────────────────────────────────
+#  Herramientas y sistema operativo
+# ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# Pruebas / cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+LICENCE
