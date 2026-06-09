@@ -16,13 +16,14 @@ nunca se almacena, y sin ella la bóveda es indescifrable.
 
 ## Tabla de contenidos
 
-- [Características](#características)
-- [Modelo de seguridad](#modelo-de-seguridad)
-- [Instalación y uso](#instalación-y-uso)
-- [Ejecutable para Windows](#ejecutable-para-windows)
-- [Estructura](#estructura)
-- [Conceptos que demuestra este proyecto](#conceptos-que-demuestra-este-proyecto)
-- [Licencia](#licencia)
+- [🔐 Gestor de Contraseñas](#-gestor-de-contraseñas)
+  - [Tabla de contenidos](#tabla-de-contenidos)
+  - [Características](#características)
+  - [Modelo de seguridad](#modelo-de-seguridad)
+  - [Instalación y uso](#instalación-y-uso)
+  - [Ejecutable para Windows](#ejecutable-para-windows)
+  - [Estructura](#estructura)
+  - [Conceptos que demuestra este proyecto](#conceptos-que-demuestra-este-proyecto)
 
 ---
 
@@ -145,12 +146,6 @@ La bóveda se guarda en `~/.password_manager/vault.dat` (en tu carpeta de usuari
 - Separación de responsabilidades (núcleo vs. interfaz).
 - Persistencia segura (escritura atómica para evitar corrupción).
 - UX de seguridad (auto-bloqueo, borrado de portapapeles).
-
----
-
-## Licencia
-
-Distribuido bajo la licencia **MIT**. Consulta el archivo [`LICENSE`](LICENSE) para más detalles.
 
 ---
 
