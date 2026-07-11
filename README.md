@@ -78,7 +78,7 @@ Contraseña maestra
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/<tu-usuario>/PasswordManager.git
+git clone https://github.com/LianDev00/PasswordManager.git
 cd PasswordManager
 
 # 2. (Recomendado) crear un entorno virtual
