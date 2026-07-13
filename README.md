@@ -145,9 +145,3 @@ La bóveda se guarda en `~/.password_manager/vault.dat` (en tu carpeta de usuari
 - Separación de responsabilidades (núcleo vs. interfaz).
 - Persistencia segura (escritura atómica para evitar corrupción).
 - UX de seguridad (auto-bloqueo, borrado de portapapeles).
-
----
-
-> ⚠️ **Descargo de responsabilidad:** software educativo y de portafolio, ofrecido
-> "tal cual", sin garantías. El autor no se responsabiliza de pérdidas de datos.
-> Haz copias de seguridad periódicas de tu archivo de bóveda.
